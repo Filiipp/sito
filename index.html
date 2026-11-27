@@ -379,7 +379,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 
   // aspetta il caricamento del font, altrimenti le misure del testo sono sbagliate
   const fontPronto = document.fonts && document.fonts.load
-    ? document.fonts.load('800 120px "Bricolage Grotesque"', 'FiloL')
+    ? document.fonts.load('800 120px "Bricolage Grotesque"', 'FiLoL')
     : Promise.resolve();
   fontPronto.catch(()=>{}).then(()=> document.fonts ? document.fonts.ready : null).then(setup);
 })();
