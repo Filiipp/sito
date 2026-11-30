@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FiloL</title>F
+<title>FiloL</title>
 <meta name="description" content="Sfoglia i prodotti per categoria e richiedi informazioni con un tocco.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -425,7 +425,7 @@ const Stampe = [
   {nome: "Dispenser stuzzicadenti", categoria: "Casa", prezzo: "€ 3", foto: ["immagini_stampe/Dispenser stuzzicadenti.png","immagini_stampe/Dispenser stuzzicadenti2.png"], descrizione: "Dispenser per stuzzicadenti." },
   {nome: "Stampo per cioccolatini", categoria: "Casa", prezzo: "€ ...", foto: ["immagini_stampe/silicone1.jpg","immagini_stampe/silicone2.jpg"], descrizione: "Stampo in silicone alimentare." },
   /* fai da te*/
-  {nome: "Box modulare", categoria: "Fai fa te", prezzo: "€ 15 ", foto: ["immagini_stampe/bbox.jpg"], descrizione: "Scatola porta oggetti personalizzabile modulare." },
+  {nome: "Box modulare", categoria: "Fai da te", prezzo: "€ 15 ", foto: ["immagini_stampe/bbox.jpg"], descrizione: "Scatola porta oggetti personalizzabile modulare." },
   
   /*smoke*/
   {nome: "Stand porta clipper", categoria: "smoke", prezzo: "€ 5 ", foto: ["immagini_stampe/portaclipper.jpeg",""], descrizione: "Stand per la porta clipper con 10 alloggiamenti." },
@@ -493,7 +493,7 @@ function disegna(){
           <span class="cat">${esc(p.categoria)}</span>
           <h3>${esc(p.nome)}</h3>
           <p>${esc(p.descrizione)}</p>
-          /* <div class="price">${esc(p.prezzo)}</div> */
+          <!-- <div class="price">${esc(p.prezzo)}</div> -->
           <div class="actions">
             <a class="btn primary" href="${linkWhatsApp(p)}" target="_blank" rel="noopener">WhatsApp</a>
             <a class="btn ghost" href="${linkEmail(p)}">Email</a>
